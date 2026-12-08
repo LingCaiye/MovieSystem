@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "星海影城电影购票"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "浏览电影、选座和查看订单"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "星海影城"
+    }
+  ]
+}
